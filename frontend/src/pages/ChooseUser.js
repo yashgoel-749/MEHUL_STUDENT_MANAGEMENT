@@ -95,7 +95,7 @@ const ChooseUser = ({ visitor }) => {
                 <StyledTypography>
                   Admin
                 </StyledTypography>
-                Login as an administrator to access the dashboard to manage app data.
+                Login as an administrator to access the dashboard to manage app's data.
               </StyledPaper>
             </div>
           </Grid>
